@@ -112,7 +112,7 @@ async function run() {
       info = await api.ping();
       s4('pass', `host ${info.hostVersion}, extension ${info.extensionVersion}`);
     } catch (e) {
-      fail(s4, errText(e) + ' - run install.ps1 so the native host is registered with Firefox.');
+      fail(s4, errText(e) + ' - install the native host: open the wusbfff toolbar popup for the install command, then run these checks again.');
     }
   } else s4('skip', 'Needs the extension.');
 

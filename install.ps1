@@ -1,6 +1,9 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 # Installs the wusbfff native host for the current user (no admin needed).
 # Files go to %LOCALAPPDATA%\wusbfff, so this folder can be moved or deleted afterwards.
+# Offers to install Python through winget if it is missing, registers the host for Firefox (HKCU)
+# and reports whether a connected Quest/Android device has a WinUSB driver (drivers are not installed).
+# Safe to run again to update the host.
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $dest = Join-Path $env:LOCALAPPDATA 'wusbfff'

@@ -1,5 +1,6 @@
 # SPDX-License-Identifier: AGPL-3.0-only
-# Builds dist\wusbfff-<version>.xpi and dist\wusbfff-<version>-windows.zip (xpi + host + installer + tester).
+# Builds dist\wusbfff-<version>.xpi and dist\wusbfff-<version>-windows.zip
+# (xpi + host + installer scripts + tester + README + LICENSE). Deletes dist\ first. See RELEASE.md.
 #   .\package.ps1          unsigned build
 #   .\package.ps1 -Sign    also signs the xpi on addons.mozilla.org (unlisted, free);
 #                          needs WEB_EXT_API_KEY and WEB_EXT_API_SECRET (AMO > Tools > Manage API Keys)

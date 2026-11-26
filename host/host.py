@@ -4,7 +4,8 @@
 
 Control channel: Firefox native messaging (stdin/stdout, 4-byte length + JSON).
 It is used only to start the host and hand the extension a loopback port and a
-one-time token ({"op": "hello"} -> {"ok": true, "port": N, "token": "..."}).
+random per-run token ({"op": "hello"} -> {"ok": true, "port": N, "token": "...", "version": "..."}).
+The WebSocket client must send an Origin of moz-extension://... and {"auth": token} first; it gets "ready".
 
 Data channel: binary WebSocket on 127.0.0.1 (no base64, no 1 MB message cap).
 Frame (both directions): u32le header_len | header JSON (utf-8) | raw payload
